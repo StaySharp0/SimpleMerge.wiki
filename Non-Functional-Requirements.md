@@ -2,4 +2,6 @@
 blah blah
 ## NR1.1. User Response ##
 
-# NR2. Usability #
+## NR2. Usability ##
+
+# Constraints #
