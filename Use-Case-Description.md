@@ -1,14 +1,53 @@
 # Use Cases #
-UC1 Simple
-UC2 Merge
-...
+UC1 Load  
+UC2 Save  
+UC3 Edit  
+UC4 Compare  
+UC5 Copy
 
-
-## UC1 Simple ##
+# Description #
+## UC1 Load ##
 ### 1.1 Preconditions: ###
-
+전제조건 : 이 UC가 발생하기 전에 다른 유스케이스는 어떤 상태여야만 하는가?
 ### 1.2 Main Flow: ###
-
+주된 흐름
 ### 1.3 Subflows: ###
-
+독자가 더 잘 이해할 수 있도록, Main을 좀 더 상세하게 설명한 것
 ### 1.4 Alternative Flows: ###
+예외상황 ; 어떤 오류가 발생할 수 있는가?
+
+## UC2 Save ##
+### 2.1 Preconditions: ###
+
+### 2.2 Main Flow: ###
+
+### 2.3 Subflows: ###
+
+### 2.4 Alternative Flows: ###
+
+## UC3 Edit ##
+### 3.1 Preconditions: ###
+
+### 3.2 Main Flow: ###
+
+### 3.3 Subflows: ###
+
+### 3.4 Alternative Flows: ###
+
+## UC4 Compare ##
+### 4.1 Preconditions: ###
+
+### 4.2 Main Flow: ###
+
+### 4.3 Subflows: ###
+
+### 4.4 Alternative Flows: ###
+
+## UC5 Copy ##
+### 5.1 Preconditions: ###
+
+### 5.2 Main Flow: ###
+
+### 5.3 Subflows: ###
+
+### 5.4 Alternative Flows: ###
