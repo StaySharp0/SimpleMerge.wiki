@@ -19,45 +19,55 @@ UC5 Copy
 
 ## UC1 Load ##
 ### 1.1 Preconditions: ###
+1. 최소 두 개 이상의 파일이 준비되어 있어야 한다.  
 
 ### 1.2 Main Flow: ###
 
 ### 1.3 Subflows: ###
  
 ### 1.4 Alternative Flows: ###
+[E1] 선택된 파일이 0개 혹은 1개뿐이면 실행이 되지 않거나 에러 메시지를 띄운다.  
 
 ## UC2 Save ##
 ### 2.1 Preconditions: ###
+1. Save를 실행하기 위해서 Load가 완료되어 있어야 한다.  
 
 ### 2.2 Main Flow: ###
 
 ### 2.3 Subflows: ###
 
 ### 2.4 Alternative Flows: ###
+[E1] Load가 실행된 후가 아니면 Save는 실행되지 않는다.  
 
 ## UC3 Edit ##
 ### 3.1 Preconditions: ###
+1. Edit를 실행하기 위해서 Load가 완료되어 있어야 한다.  
 
 ### 3.2 Main Flow: ###
 
 ### 3.3 Subflows: ###
 
 ### 3.4 Alternative Flows: ###
+[E1] Load가 실행된 후가 아니면 Save는 실행되지 않는다.  
 
 ## UC4 Compare ##
 ### 4.1 Preconditions: ###
+1. Compare를 실행하기 위해서 Load가 완료되어 있어야 한다.  
 
 ### 4.2 Main Flow: ###
 
 ### 4.3 Subflows: ###
 
 ### 4.4 Alternative Flows: ###
+[E1] Load가 실행된 후가 아니면 Compare는 실행되지 않는다.  
 
 ## UC5 Copy ##
 ### 5.1 Preconditions: ###
+1. Copy를 실행하기 위해서 Load 실행 후 Compare가 완료되어 있어야 한다.  
 
 ### 5.2 Main Flow: ###
 
 ### 5.3 Subflows: ###
 
-### 5.4 Alternative Flows: ###
+### 5.4 Alternative Flows: ###  
+[E1] Load와 Compare가 실행된 후가 아니면 Copy는 실행되지 않는다.  
