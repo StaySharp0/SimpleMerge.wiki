@@ -6,7 +6,8 @@ UC4 Compare
 UC5 Copy
 
 # Description #
-## Example ##  *Use Case-based Req. 문서 7페이지를 참고하세유*
+## Example ##  
+*Use Case-based Req. 문서 7페이지를 참고하세유*
 ### 1.1 Preconditions: ###
 전제조건 : 이 UC가 발생하기 전에 다른 유스케이스는 어떤 상태여야만 하는가?
 ### 1.2 Main Flow: ###
