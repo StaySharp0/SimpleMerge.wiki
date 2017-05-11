@@ -1,4 +1,4 @@
-__# [[SimpleMerge|Home]] #
+# [[SimpleMerge|Home]] #
 
 ## 1장 ##
 *  [[Introduction to the System]]
