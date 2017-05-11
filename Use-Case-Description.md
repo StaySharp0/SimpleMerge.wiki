@@ -6,15 +6,15 @@ UC4 Compare
 UC5 Copy
 
 # Description #
-## Example ##  
+## UCX Example ##  
 *Use Case-based Req. 문서 7페이지를 참고하세유*
-### 1.1 Preconditions: ###
+### X.1 Preconditions: ###
 전제조건 : 이 UC가 발생하기 전에 다른 유스케이스는 어떤 상태여야만 하는가?
-### 1.2 Main Flow: ###
+### X.2 Main Flow: ###
 주된 흐름
-### 1.3 Subflows: ###
+### X.3 Subflows: ###
 독자가 더 잘 이해할 수 있도록, Main을 좀 더 상세하게 설명한 것  
-### 1.4 Alternative Flows: ###
+### X.4 Alternative Flows: ###
 예외상황 ; 어떤 오류가 발생할 수 있는가? 
 
 ## UC1 Load ##
