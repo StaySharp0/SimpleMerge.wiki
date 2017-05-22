@@ -13,3 +13,6 @@
 *  [[Development and Target Platforms]]
 *  [[Project Glossary]]
 *  [[Document Revision History]]
+
+# 회의록 #
+* [[0522 월 회의록]]
