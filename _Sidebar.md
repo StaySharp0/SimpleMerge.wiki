@@ -15,4 +15,4 @@
 *  [[Document Revision History]]
 
 # 회의록 #
-* [[0522 월 회의록]]
+* [[5월22일 월요일]]
