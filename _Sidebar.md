@@ -1,7 +1,7 @@
 # [[SimpleMerge SRS|Home]] #
 
 ## 1장 ##
-*  [[Introduction to the System]]
+*  [[Introduction]]
 
 ## 2장 ##
 *  [[Use Case Diagram]] 
