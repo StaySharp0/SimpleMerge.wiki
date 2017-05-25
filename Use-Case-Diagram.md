@@ -1,2 +1,3 @@
 # Use Case Diagram #
-//그림
+![Use Case Diagram](SimpleMerge/diagram.PNG)
+
