@@ -1,7 +1,9 @@
 # NR1. Performance #
-blah blah
-## NR1.1. User Response ##
-
-## NR2. Usability ##
+프로그램은 사용자가 입력을 할 때까지 대기하고 있어야 하며, 사용자의 어떤 동작에 대해서도 오류가 생기지 않도록 적절하게 처리할 수 있어야 한다. 비교하고 병합하는 기능이 오류 없이 정확하고 빠르게 구현되어야 한다.
 
 # Constraints #
+모든 개발 과정은 Java로 구현된다.  
+모든 테스팅은 JUnit과 EasyMock를 사용한다.  
+프로그램 구조는 MVC 패턴을 따른다.
+테스트 케이스는 정상 상황과 비정상 상황을 모두 포함하고 있어야 한다.
+GUI testing framwork를 사용한다.
